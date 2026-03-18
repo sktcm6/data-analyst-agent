@@ -1,0 +1,2 @@
+class LocalExecutor:
+    pass
